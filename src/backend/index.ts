@@ -1,3 +1,4 @@
+import './bunCompat'
 import * as Sentry from '@sentry/bun'
 
 import type { HydrabaseTelemetryContext } from '../utils/log'
